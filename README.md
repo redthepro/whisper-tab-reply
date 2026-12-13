@@ -1,5 +1,7 @@
 # Whisper Tab Reply
 
+<img src="curseforge/logo.png" alt="Whisper Tab Reply project logo" width="96" height="96">
+
 Whisper Tab Reply sends replies to the player in the **WoW Forever** whisper tab you have selected. If you're quoting an enchant to one customer when another whispers you, press **R** in the first customer's tab to finish the quote.
 
 ## Install

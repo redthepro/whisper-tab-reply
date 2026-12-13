@@ -1,0 +1,10 @@
+{
+  "changelog": "- Enter, the Reply key and `/r` address the selected character or Battle.net whisper tab. Cross-realm names and linked enchants are supported.\n- Park a draft when switching tabs and resume it with Enter during the same session.\n- Keep explicit whispers and channel commands addressed as typed. If a selected recipient is unavailable, close the implicit reply and show a message.",
+  "changelogType": "markdown",
+  "displayName": "Whisper Tab Reply 1.0.0",
+  "gameVersions": [
+    17053
+  ],
+  "releaseType": "release",
+  "isMarkedForManualRelease": false
+}
