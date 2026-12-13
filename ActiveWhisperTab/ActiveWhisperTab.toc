@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Whisper Tab Reply
+## Notes: Addresses Enter and Reply to the player in the selected whisper tab.
+## Author: redthepro
+## X-Website: https://github.com/redthepro/whisper-tab-reply
+## Version: 1.0.0
+## Dependencies: Blizzard_ChatFrameBase
+
+ActiveWhisperTab.lua
